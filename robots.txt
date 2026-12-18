@@ -1,0 +1,6 @@
+# https://www.robotstxt.org/robotstxt.html
+# SITE DOMAIN: replace https://YOUR-DOMAIN.com with the real deployed URL before launch.
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml

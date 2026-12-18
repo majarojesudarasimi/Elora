@@ -1,0 +1,30 @@
+{
+  "name": "ELORA",
+  "short_name": "ELORA",
+  "description": "ELORA is a technology company building useful digital products and developing technology solutions.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "theme_color": "#f6efe6",
+  "background_color": "#f6efe6",
+  "icons": [
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

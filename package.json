@@ -1,0 +1,14 @@
+{
+  "name": "elora-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ELORA company website (static site with Vercel serverless contact endpoint)",
+  "scripts": {
+    "apply-site-url": "node scripts/apply-site-url.js",
+    "build": "node scripts/apply-site-url.js",
+    "check": "node scripts/check-site.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
